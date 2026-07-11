@@ -1,0 +1,9 @@
+{
+	"id": "vaultsync",
+	"name": "VaultSync",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Sync your vault across devices using your own free Supabase project.",
+	"author": "Vlad Bacila",
+	"isDesktopOnly": false
+}
